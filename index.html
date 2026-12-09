@@ -694,7 +694,7 @@ html.nightmare .r2 { filter: drop-shadow(0 0 34px rgba(255, 70, 85, .9)); }
 
           <div class="hero-copy hl" style="--d:1s">
             <p class="lede">Entre dans l'univers de NightmareForMe : ses agents, ses clips et sa progression sur Valorant.</p>
-            <p class="roll" aria-label="En bref : initiateur, Iso en top 1, Bronze 2, en recherche d'équipe"><b id="roll" aria-hidden="true"></b></p>
+            <p class="roll" aria-label="En bref : duelliste, Iso en top 1, Bronze 2, en recherche d'équipe"><b id="roll" aria-hidden="true"></b></p>
             <div class="cta">
               <a class="btn btn-primary" href="#agents">Voir les agents <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
               <a class="btn btn-ghost" href="#clips">Les clips</a>
@@ -706,7 +706,7 @@ html.nightmare .r2 { filter: drop-shadow(0 0 34px rgba(255, 70, 85, .9)); }
         <dl class="idbar hl" style="--d:1.2s">
           <div><dt>Pseudo</dt><dd>NightmareForMe</dd></div>
           <div><dt>Jeu</dt><dd>Valorant</dd></div>
-          <div><dt>Rôle</dt><dd>Initiateur</dd></div>
+          <div><dt>Rôle</dt><dd>Duelliste</dd></div>
           <div><dt>Rang</dt><dd style="color:#cd8b4a">Bronze 2</dd></div>
           <div><dt>Équipe</dt><dd>En recherche</dd></div>
         </dl>
@@ -1396,7 +1396,7 @@ html.nightmare .r2 { filter: drop-shadow(0 0 34px rgba(255, 70, 85, .9)); }
   function qsa(s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); }
 
   /* ---------- Phrase qui change ---------- */
-  var roll = qs('#roll'), words = ['Initiateur', 'Iso en top 1', 'Bronze 2', "En recherche d'équipe"];
+  var roll = qs('#roll'), words = ['Duelliste', 'Iso en top 1', 'Bronze 2', "En recherche d'équipe"];
   if (roll) {
     if (reduce) roll.textContent = words.join(' · ');
     else {
